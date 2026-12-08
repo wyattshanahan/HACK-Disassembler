@@ -32,3 +32,4 @@ The samples directory contains several example .hack files to run through the di
 - COBOL
 - JavaScript
 - Pascal
+- R
